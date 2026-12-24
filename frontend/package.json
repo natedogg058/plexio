@@ -23,7 +23,7 @@
     "@radix-ui/react-switch": "^1.0.3",
     "@radix-ui/react-toast": "^1.2.2",
     "@radix-ui/react-tooltip": "^1.0.7",
-    "axios": "^1.6.8",
+    "axios": "^1.22.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
     "js-base64": "^3.7.7",
